@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "peaktrellis"
+version = "0.1.0"
+description = "From joint load scenarios to auditable, risk-aware batch compute schedules"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+dependencies = ["numpy>=2,<3","scipy>=1.14,<2","torch>=2.5,<3","requests>=2.32,<3","safetensors>=0.5,<1"]
+
+[project.optional-dependencies]
+foundation = ["chronos-forecasting>=3,<4","transformers>=5,<6"]
+test = ["pytest>=8","pytest-cov>=6","ruff>=0.12"]
+
+[project.scripts]
+peaktrellis = "peaktrellis.cli:main"
+
+[tool.setuptools]
+packages = ["peaktrellis"]
+
+[tool.setuptools.package-data]
+peaktrellis = ["dispatch.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I","UP","B","RUF"]
+ignore = ["RUF001","RUF002","RUF003"]
