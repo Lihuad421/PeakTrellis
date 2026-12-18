@@ -1,0 +1,44 @@
+{
+  "0.0": {
+    "compact_days": 0,
+    "days": 457,
+    "max_bank_gap": 0.0,
+    "realized_cost": 0.9016794275651707,
+    "estimated_median_ms": 123.00210000830702
+  },
+  "0.0025": {
+    "compact_days": 46,
+    "days": 457,
+    "max_bank_gap": 0.002072879711181863,
+    "realized_cost": 0.9017976321049693,
+    "estimated_median_ms": 123.00210000830702
+  },
+  "0.005": {
+    "compact_days": 102,
+    "days": 457,
+    "max_bank_gap": 0.004601678993595426,
+    "realized_cost": 0.9024186779213671,
+    "estimated_median_ms": 121.25690001994371
+  },
+  "0.01": {
+    "compact_days": 205,
+    "days": 457,
+    "max_bank_gap": 0.009362447375502736,
+    "realized_cost": 0.903595719337027,
+    "estimated_median_ms": 98.73819997301325
+  },
+  "0.02": {
+    "compact_days": 368,
+    "days": 457,
+    "max_bank_gap": 0.018682329953248367,
+    "realized_cost": 0.9057175407448217,
+    "estimated_median_ms": 42.70309998537414
+  },
+  "0.05": {
+    "compact_days": 457,
+    "days": 457,
+    "max_bank_gap": 0.03495628256076355,
+    "realized_cost": 0.9063872754557444,
+    "estimated_median_ms": 39.82380003435537
+  }
+}
