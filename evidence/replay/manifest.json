@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "settings": {
+    "window": 84,
+    "budget": 10,
+    "seed": 3107,
+    "risk": {
+      "alpha": 0.8,
+      "tail": 0.7,
+      "smooth": 0.04
+    }
+  },
+  "contract": {
+    "names": [
+      "BE",
+      "DE",
+      "HU",
+      "IT",
+      "NL",
+      "PL"
+    ],
+    "nameplate": [
+      11,
+      24,
+      8,
+      17,
+      13,
+      16
+    ],
+    "rack": [
+      0.145,
+      0.135,
+      0.16,
+      0.15,
+      0.14,
+      0.15
+    ],
+    "ramp": [
+      0.085,
+      0.079,
+      0.09,
+      0.085,
+      0.082,
+      0.09
+    ],
+    "jobs": [
+      {
+        "release": 0,
+        "due": 6,
+        "energy": 36.312000000000005
+      },
+      {
+        "release": 4,
+        "due": 12,
+        "energy": 36.312000000000005
+      },
+      {
+        "release": 10,
+        "due": 18,
+        "energy": 36.312000000000005
+      },
+      {
+        "release": 16,
+        "due": 24,
+        "energy": 36.312000000000005
+      }
+    ]
+  },
+  "lag": 1,
+  "levels": [
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    0.95
+  ],
+  "inputs": "51a10c16a086647e990f11538ed74cc03b3fb02526bf48784db2a6dfed58ff56",
+  "origin": "2015-01-02",
+  "first_issue": 1461,
+  "sites": [
+    "BE",
+    "DE",
+    "HU",
+    "IT",
+    "NL",
+    "PL"
+  ],
+  "test_start": "2019-07-01",
+  "point": [
+    "weekly",
+    "ridge",
+    "chronos",
+    "graph",
+    "local",
+    "flat"
+  ],
+  "quantiles": [
+    "chronos",
+    "graph",
+    "local",
+    "flat"
+  ],
+  "policies": [
+    "uniform",
+    "weekly",
+    "ridge",
+    "chronos",
+    "graph",
+    "mean",
+    "independent",
+    "full",
+    "peak",
+    "euclidean",
+    "random",
+    "oracle"
+  ],
+  "platform": "Windows",
+  "python": "3.12.3",
+  "packages": {
+    "torch": "2.16.0+cpu",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  }
+}
